@@ -1,5 +1,5 @@
-# PostgreSQL. Versions 9.3 and up are supported.
 #
+# PostgreSQL. Versions 9.3 and up are supported.
 # Install the pg driver:
 #   gem install pg
 # On macOS with Homebrew:
@@ -15,6 +15,10 @@
 default: &default
   adapter: postgresql
   encoding: unicode
+  username: postgres
+  password: test123
+  host: localhost
+  port: 5432
   # For details on connection pooling, see Rails configuration guide
   # https://guides.rubyonrails.org/configuring.html#database-pooling
   max_connections: <%= ENV.fetch("RAILS_MAX_THREADS") { 5 } %>
