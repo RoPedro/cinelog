@@ -1,8 +1,8 @@
 <div>
-  <h1>Upcoming</h1>
+  <h1 class="text-4xl font-bold text-blue-600">Upcoming</h1>
 
   <% @upcoming_movies["results"].each do |movie| %>
-    <h2><%= movie["original_title"] %></h2>
-    <h2><%= movie["overview"] %></h2>
+    <p><%= movie["original_title"] %></p>
+    <p><%= movie["overview"] %></p>
   <% end %>
 </div>

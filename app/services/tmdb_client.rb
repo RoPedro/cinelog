@@ -10,10 +10,15 @@ class TmdbClient
 
   def get_upcoming
     response = @conn.get("movie/upcoming")
+    parse_body(response)
+  end
+
+  def get_movie_details(id)
+    response = @conn.get("movie/#{id}")
 
     # DEBUG
-    puts "STATUS: response status: #{response.status}"
-    puts "BODY: #{response.body}"
+    puts "response: #{response.body}"
+    puts "status: #{response.status}"
 
     parse_body(response)
   end
